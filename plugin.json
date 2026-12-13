@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "employer-based-sponsor-plugin",
+  "version": "0.1.0",
+  "description": "Look up which US employers file H-1B (LCA) and green-card (PERM) sponsorships using DOL public disclosure data via MCP tools. MVP scope: LCA + PERM only (no USCIS).",
+  "author": {
+    "name": "WageWise / h1bcompany.com"
+  },
+  "homepage": "https://www.h1bcompany.com",
+  "repository": "https://github.com/yur2826/employer-based-sponsor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "h1b",
+    "visa",
+    "sponsorship",
+    "lca",
+    "perm",
+    "immigration",
+    "dol",
+    "employer-based"
+  ]
+}

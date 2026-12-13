@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "employer-based-sponsors": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["./dist/index.js"],
+      "cwd": "${CURSOR_PLUGIN_ROOT}",
+      "env": {
+        "SUPABASE_URL": "${SUPABASE_URL}",
+        "SUPABASE_ANON_KEY": "${SUPABASE_ANON_KEY}"
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "employer-based-sponsor-plugin",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": "https://github.com/yur2826/employer-based-sponsor-plugin",
+  "description": "Cursor/Grok marketplace plugin: employer-based LCA (H-1B) + PERM sponsor data via MCP (no USCIS in MVP)",
+  "type": "module",
+  "bin": {
+    "employer-based-sponsor-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "start:http": "node dist/http.js",
+    "dev": "tsx src/index.ts",
+    "dev:http": "tsx src/http.ts",
+    "smoke": "tsx scripts/smoke.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@supabase/supabase-js": "^2.49.8",
+    "express": "^5.2.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^22.15.21",
+    "dotenv": "^16.5.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
